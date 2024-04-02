@@ -1,7 +1,7 @@
 # OrcaSlicerのインストール手順
 
 ## 1.以下のOrcaSlicerのgithubを開く
-[OrcaSlicer_github](https://github.com/SoftFever/OrcaSlicer?tab=readme-ov-file)
+OrcaSlicer [Official Website](https://github.com/SoftFever/OrcaSlicer?tab=readme-ov-file)
 
 ## 2.READMEに記載されているDownloadの以下の部分を開く
 
