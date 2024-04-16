@@ -11,12 +11,13 @@ K1 MAXにおいてはレベリングをする時にはベッド温度が低い�
 ### 変更後
 ![image](https://github.com/open-rdc/Creality-K1-Slicer-Profiles/assets/91714744/d85cafae-aef7-4269-b2ff-5c657ded2b1f)
 
-
-`M140 S0
+書き換え後のG-code
+```
+M140 S0
 M104 S0 
 M190 S[bed_temperature_initial_layer_single]
 G4 P300000
-START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single]`
-
+START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single]
+```
 
 詳細は[本issues](https://github.com/open-rdc/Creality-K1-Slicer-Profiles/issues/12#issuecomment-2026813512)を参照のこと
