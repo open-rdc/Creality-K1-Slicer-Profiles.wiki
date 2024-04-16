@@ -6,10 +6,10 @@ K1 MAXにおいてはレベリングをする時にはベッド温度が低い�
 ## プリンタG-codeを選択
 ### 書き換えを行う．
 ### オリジナル
-![image](https://github.com/open-rdc/Creality-K1-Slicer-Profiles/assets/91714744/d85cafae-aef7-4269-b2ff-5c657ded2b1f)
+![image](https://github.com/open-rdc/Creality-K1-Slicer-Profiles/assets/91714744/57a60d93-21a5-48e6-829f-a1f6845f309e)
 
 ### 変更後
-![image](https://github.com/open-rdc/Creality-K1-Slicer-Profiles/assets/91714744/57a60d93-21a5-48e6-829f-a1f6845f309e)
+![image](https://github.com/open-rdc/Creality-K1-Slicer-Profiles/assets/91714744/d85cafae-aef7-4269-b2ff-5c657ded2b1f)
 
 
 `M140 S0
