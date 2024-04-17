@@ -1,3 +1,5 @@
+オプションでmmと精度が高いを追加
+
 
 ファイル→書き出し→CAD形式
 ![image](https://github.com/open-rdc/Creality-K1-Slicer-Profiles/assets/91714744/d9ef6fda-41b7-4d3f-9aa1-12f67ec59a07)
