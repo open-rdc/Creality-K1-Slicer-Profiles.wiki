@@ -11,7 +11,8 @@
 3. [プリント開始・後片付け](https://github.com/open-rdc/Creality-K1-Slicer-Profiles/wiki/%E3%83%97%E3%83%AA%E3%83%B3%E3%82%BF%E3%81%AE%E9%96%8B%E5%A7%8B,-%E5%BE%8C%E7%89%87%E4%BB%98%E3%81%91%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
 ## Tips
-- [フィラメント交換方法](https://github.com/open-rdc/Creality-K1-Slicer-Profiles/wiki/%E3%83%95%E3%82%A3%E3%83%A9%E3%83%A1%E3%83%B3%E3%83%88%E4%BA%A4%E6%8F%9B%E3%81%AE%E6%89%8B%E9%A0%86)
+- [フィラメント交換の手順（kexcelled PLA）](https://github.com/open-rdc/Creality-K1-Slicer-Profiles/wiki/%E3%83%95%E3%82%A3%E3%83%A9%E3%83%A1%E3%83%B3%E3%83%88%E4%BA%A4%E6%8F%9B%E3%81%AE%E6%89%8B%E9%A0%86)
+- [フィラメント交換の温度（overture ABS）](https://github.com/open-rdc/Creality-K1-Slicer-Profiles/wiki/%E3%83%95%E3%82%A3%E3%83%A9%E3%83%A1%E3%83%B3%E3%83%88%E4%BA%A4%E6%8F%9B%E3%81%AE%E6%89%8B%E9%A0%86)
 - [スライサーからプリンターに接続するためには](https://github.com/open-rdc/Creality-K1-Slicer-Profiles/wiki/IP%E6%8E%A5%E7%B6%9A%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 - [root化](https://github.com/open-rdc/Creality-K1-Slicer-Profiles/wiki/root%E5%8C%96%E6%89%8B%E9%A0%86)
 - [ベッドの歪みに関して](https://github.com/open-rdc/Creality-K1-Slicer-Profiles/wiki/%E3%83%99%E3%83%83%E3%83%89%E6%B8%A9%E5%BA%A6%E3%81%AEG%E2%80%90code)
